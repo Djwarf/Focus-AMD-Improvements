@@ -507,7 +507,7 @@ default_uov_method = get_config_item_or_set_default(
 )
 default_controlnet_image_count = get_config_item_or_set_default(
     key='default_controlnet_image_count',
-    default_value=4,
+    default_value=10,
     validator=lambda x: isinstance(x, int) and x > 0,
     expected_type=int
 )
