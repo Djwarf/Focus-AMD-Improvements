@@ -527,6 +527,7 @@ select
 sensational
 serious
 set
+sexy
 shaped
 sharp
 shielded

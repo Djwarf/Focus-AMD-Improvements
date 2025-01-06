@@ -155,6 +155,7 @@ class Steps(IntEnum):
     PerfectQuality = 480
     ExtremeQuality = 240
     HighQuality = 120
+    GoodQuality = 90
     QUALITY = 60
     SPEED = 30
     EXTREME_SPEED = 8
@@ -171,6 +172,7 @@ class StepsUOV(IntEnum):
     PerfectQuality = 512
     ExtremeQuality = 256
     HighQuality = 64
+    GoodQuality = 48
     QUALITY = 36
     SPEED = 18
     EXTREME_SPEED = 8
@@ -183,6 +185,7 @@ class Performance(Enum):
     PerfectQuality = 'Perfect Quality'
     ExtremeQuality = 'Extreme Quality'
     HighQuality = 'High Quality'
+    GoodQuality = 'Good Quality'
     QUALITY = 'Quality'
     SPEED = 'Speed'
     EXTREME_SPEED = 'Extreme Speed'
