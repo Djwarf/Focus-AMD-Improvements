@@ -99,12 +99,23 @@ describe_type_anime = 'Art/Anime'
 describe_types = [describe_type_photo, describe_type_anime]
 
 sdxl_aspect_ratios = [
-    '704*1408', '704*1344', '768*1344', '768*1280', '832*1216', '832*1152',
-    '896*1152', '896*1088', '960*1088', '960*1024', '1024*1024', '1024*960',
-    '1088*960', '1088*896', '1152*896', '1152*832', '1216*832', '1280*768',
-    '1344*768', '1344*704', '1408*704', '1472*704', '1536*640', '1600*640',
-    '1664*576', '1728*576'
+    "1024*1024",     # Base resolution
+    "1536*1024",     # HD
+    '1920*1080',     # Full HD
+    "2048*1536",     # 3MP
+    "2560*1440",     # 2.5K
+    "3840*2160",     # 4K
+    "4096*2160",     # DCI 4K
+    "8192*4320"      # 8K
 ]
+
+# sdxl_aspect_ratios = [
+#     '704*1408', '704*1344', '768*1344', '768*1280', '832*1216', '832*1152',
+#     '896*1152', '896*1088', '960*1088', '960*1024', '1024*1024', '1024*960',
+#     '1088*960', '1088*896', '1152*896', '1152*832', '1216*832', '1280*768',
+#     '1344*768', '1344*704', '1408*704', '1472*704', '1536*640', '1600*640',
+#     '1664*576', '1728*576'
+# ]
 
 
 class MetadataScheme(Enum):
@@ -137,11 +148,15 @@ class PerformanceLoRA(Enum):
 
 
 class Steps(IntEnum):
+    PerfectQuality = 480
+    ExtremeQuality = 240
+    HighQuality = 120
     QUALITY = 60
     SPEED = 30
     EXTREME_SPEED = 8
     LIGHTNING = 4
-    HYPER_SD = 4
+    HYPER_SD = 2
+    Flash = 1
 
     @classmethod
     def keys(cls) -> list:
@@ -149,19 +164,27 @@ class Steps(IntEnum):
 
 
 class StepsUOV(IntEnum):
+    PerfectQuality = 512
+    ExtremeQuality = 256
+    HighQuality = 64
     QUALITY = 36
     SPEED = 18
     EXTREME_SPEED = 8
     LIGHTNING = 4
-    HYPER_SD = 4
+    HYPER_SD = 2
+    Flash = 1
 
 
 class Performance(Enum):
+    PerfectQuality = 'Perfect Quality'
+    ExtremeQuality = 'Extreme Quality'
+    HighQuality = 'High Quality'
     QUALITY = 'Quality'
     SPEED = 'Speed'
     EXTREME_SPEED = 'Extreme Speed'
     LIGHTNING = 'Lightning'
     HYPER_SD = 'Hyper-SD'
+    Flash = 'Flash'
 
     @classmethod
     def list(cls) -> list:
