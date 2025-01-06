@@ -20,7 +20,7 @@ enhancement_uov_prompt_types = [enhancement_uov_prompt_type_original, enhancemen
 
 CIVITAI_NO_KARRAS = ["euler", "euler_ancestral", "heun", "dpm_fast", "dpm_adaptive", "ddim", "uni_pc"]
 
-# fooocus: a1111 (Civitai)
+# Djwar: Barwary (Civitai)
 KSAMPLER = {
     "euler": "Euler",
     "euler_ancestral": "Euler a",
@@ -99,14 +99,18 @@ describe_type_anime = 'Art/Anime'
 describe_types = [describe_type_photo, describe_type_anime]
 
 sdxl_aspect_ratios = [
+    "64*64",         # 64x64
+    "128*128",       # 128x128
+    "320*240",       # QVGA
+    "640*480",       # VGA
+    "800*600",       # SVGA
+    "1024*768",      # XGA
+    "1280*720",      # HD
     "1024*1024",     # Base resolution
     "1536*1024",     # HD
     '1920*1080',     # Full HD
-    "2048*1536",     # 3MP
+    "2048*1536",     # 3MP 
     "2560*1440",     # 2.5K
-    "3840*2160",     # 4K
-    "4096*2160",     # DCI 4K
-    "8192*4320"      # 8K
 ]
 
 # sdxl_aspect_ratios = [
@@ -119,13 +123,13 @@ sdxl_aspect_ratios = [
 
 
 class MetadataScheme(Enum):
-    FOOOCUS = 'fooocus'
-    A1111 = 'a1111'
+    Djwar = 'Djwar'
+    Barwary = 'Barwary'
 
 
 metadata_scheme = [
-    (f'{MetadataScheme.FOOOCUS.value} (json)', MetadataScheme.FOOOCUS.value),
-    (f'{MetadataScheme.A1111.value} (plain text)', MetadataScheme.A1111.value),
+    (f'{MetadataScheme.Djwar.value} (json)', MetadataScheme.Djwar.value),
+    (f'{MetadataScheme.Barwary.value} (plain text)', MetadataScheme.Barwary.value),
 ]
 
 
